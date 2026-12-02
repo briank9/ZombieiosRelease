@@ -4,6 +4,19 @@ Call of Duty: Black Ops (2010) Zombies, ported to **macOS** (Apple silicon) and 
 
 Downloads are on the [Releases](../../releases) page.
 
+## Screenshots (iPhone 16 Pro)
+
+<p>
+  <img src="screenshots/gameplay-1.jpg" width="49%">
+  <img src="screenshots/gameplay-2.jpg" width="49%">
+  <img src="screenshots/gameplay-3.jpg" width="49%">
+  <img src="screenshots/gameplay-4.jpg" width="49%">
+  <img src="screenshots/mission-select.jpg" width="49%">
+  <img src="screenshots/touch-controls.jpg" width="49%">
+  <img src="screenshots/local-coop.jpg" width="49%">
+  <img src="screenshots/host-wifi-bluetooth.jpg" width="49%">
+</p>
+
 ## What you need
 - **Your own copy of Call of Duty: Black Ops for PC (Steam).** No game files are included - the app uses the files from your copy.
 - **Mac:** Apple silicon (M1 or newer), macOS 14 or newer.
