@@ -1,0 +1,23 @@
+# BO1 Zombies for Mac and iPhone
+
+Call of Duty: Black Ops (2010) Zombies, ported to **macOS** (Apple silicon) and **iOS** - ported by briank9.
+
+Downloads are on the [Releases](../../releases) page.
+
+## What you need
+- **Your own copy of Call of Duty: Black Ops for PC (Steam).** No game files are included - the app uses the files from your copy.
+- **Mac:** Apple silicon (M1 or newer), macOS 14 or newer.
+- **iPhone:** iOS 17 or newer, about 8 GB free. Installed with Sideloadly or AltStore.
+
+## Features
+- Kino der Toten, Five, Dead Ops Arcade, and the DLC maps if you own them
+- Solo and local co-op (Wi-Fi / Bluetooth), with rejoin after a dropped connection
+- Touch controls, game controllers, vibration
+- Battery Saver mode on iPhone
+
+## Setup
+Each download has its own setup steps (`MAC_TESTER_SETUP.txt` in the Mac zip, `IOS_SETUP.txt` for iPhone).
+
+## Disclaimer
+This is an unofficial fan project. It is not affiliated with, endorsed by or connected to Activision, Treyarch or Valve.
+Call of Duty and Black Ops are trademarks of Activision Publishing, Inc. You must own the game to play.
