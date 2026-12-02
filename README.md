@@ -17,6 +17,11 @@ Downloads are on the [Releases](../../releases) page.
   <img src="screenshots/host-wifi-bluetooth.jpg" width="49%">
 </p>
 
+## Credits
+- **[MisaDev4](https://github.com/MisaDev4)** - the groundwork: the decompiled Black Ops Zombies engine
+  ([bo1-zombies-decompiled](https://github.com/MisaDev4/bo1-zombies-decompiled)) this port is built on.
+- **briank9** - the macOS / iOS port.
+
 ## What you need
 - **Your own copy of Call of Duty: Black Ops for PC (Steam).** No game files are included - the app uses the files from your copy.
 - **Mac:** Apple silicon (M1 or newer), macOS 14 or newer.
